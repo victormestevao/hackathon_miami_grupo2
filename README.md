@@ -35,20 +35,7 @@ npm run build
 
 The static output is written to `dist/`.
 
-## GitHub Pages deployment
-
-This repo includes a GitHub Actions workflow that deploys the app to GitHub Pages.
-
-To enable it:
-
-1. Push this repo to GitHub.
-2. In GitHub, open `Settings -> Pages`.
-3. Set the source to `GitHub Actions`.
-4. Push to `main` again or run the workflow manually.
-
-Because `vite.config.ts` uses `base: './'`, the app works cleanly on project pages without extra path rewrites.
-
-## Recommended usage limits
+## GitHub Pages recommended usage limits
 
 The optimized model runs in the browser, not on a server. For a smooth GitHub Pages demo, keep the default scale roughly around:
 
